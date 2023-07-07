@@ -3,6 +3,10 @@ Korte boodschap willen we partnership aangaan met Zeenea als Isatis Business Sol
 Lijkt mij goed plan. Roderic Pratt, Channel Manager heeft mij daarvoor benaderd.
 Screenshot product. Website ziet er ook goed uit. 
 Alleen voor ons platform toch een nare bijsmaak. Hebben geen PAAS of SAAS of IAAS maakt niet uit welke AAS  in Azure marketplace.
+
+![image](https://github.com/HenryN-DEN21DS/DataLog/assets/82203621/3ba7040e-3055-4457-be45-c206397e9be9)
+**Screenshot 1:** Azure Marketplace search
+
 Dan maar naar collibra want zie link hun propaganda had ik nog niet gevalideerd.
 Tja ook daar shit. Wel in Google en AWS maar niet in Azure. 
 Ook hier geldt het native Azure product PurView mij door echte Azure specialisten ontraden (2 seniors “Azure expertise club eind vorig jaar door Accenture overgenomen” i.h.k.v. GEOGIS/ARGIS voor RVO Data op Azure/DSWO_C).
