@@ -21,6 +21,7 @@ The Forrester Wave™: Data Governance Solutions, Q3 2021
 Alation de martkleader is er wel (Azure), alleen die willen aardig wat knaken. Zoals je ook ziet Zeenea is hier nog niet van de partij.
 Echter als de porfolio alleen al in Nederland ziet, is in deze markt Metadata informatie Systemen een stormachtige ontwikkeling aan de slag.
 Alleen onder de motorkap is het weer als vanouds. Wel een zeer handige applicatie component in het ecosystem erbij.
+![image](https://github.com/HenryN-DEN21DS/DataLog/assets/82203621/b4ec7e11-c888-4c01-ae22-521870b5dbf3)
 
  
 GUI is in ieder geval een UX-je. IBM infostage is daarentegen het mainframe nivo nauwelijks ontstegen.
