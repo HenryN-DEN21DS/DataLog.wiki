@@ -5,8 +5,7 @@ Screenshot product. Website ziet er ook goed uit.
 Alleen voor ons platform toch een nare bijsmaak. Hebben geen PAAS of SAAS of IAAS maakt niet uit welke AAS  in Azure marketplace.
 Dan maar naar collibra want zie link hun propaganda had ik nog niet gevalideerd.
 Tja ook daar shit. Wel in Google en AWS maar niet in Azure. 
-Ook hier geldt het native Azure product PurView mij door echte Azure specialisten ontraden (2 seniors “Azure expertise club eind vorig jaar door Accenture overgenomen” 
- i.h.k.v. GEOGIS/ARGIS voor RVO Data op Azure/DSWO_C).
+Ook hier geldt het native Azure product PurView mij door echte Azure specialisten ontraden (2 seniors “Azure expertise club eind vorig jaar door Accenture overgenomen” i.h.k.v. GEOGIS/ARGIS voor RVO Data op Azure/DSWO_C).
 
 ![image](https://github.com/HenryN-DEN21DS/DataLog/assets/82203621/59c54f8f-78e3-44c2-b89b-85ea82f01b74)
 
@@ -21,9 +20,9 @@ The Forrester Wave™: Data Governance Solutions, Q3 2021
 Alation de martkleader is er wel (Azure), alleen die willen aardig wat knaken. Zoals je ook ziet Zeenea is hier nog niet van de partij.
 Echter als de porfolio alleen al in Nederland ziet, is in deze markt Metadata informatie Systemen een stormachtige ontwikkeling aan de slag.
 Alleen onder de motorkap is het weer als vanouds. Wel een zeer handige applicatie component in het ecosystem erbij.
+
 ![image](https://github.com/HenryN-DEN21DS/DataLog/assets/82203621/b4ec7e11-c888-4c01-ae22-521870b5dbf3)
 
- 
 GUI is in ieder geval een UX-je. IBM infostage is daarentegen het mainframe nivo nauwelijks ontstegen.
 Ach ja …….     Niche wordt ook weer dicht getimmerd.
 
