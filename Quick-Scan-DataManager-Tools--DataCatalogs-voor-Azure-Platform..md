@@ -34,6 +34,6 @@ Validatie cloud entree vanuit leverancier.
 
 ![image](https://github.com/HenryN-DEN21DS/DataLog/assets/82203621/c5989000-b2d1-44eb-a324-ebec23ca34e5)
 
+Azure ontbreekt, terwijl dit vanuit de propagande pagina van Collibra Azure gebeurd. 
 
-Azure ontbreekt, terwijl dir vanuit de propagande pagina van Collibra Azure gebeurd. 
-Prutsers.
+## Prutsers.
