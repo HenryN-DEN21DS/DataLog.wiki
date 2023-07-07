@@ -31,7 +31,9 @@ https://www.collibra.com/us/en/company/newsroom/press-releases/collibra-data-int
 Release York & Brussels August 4, 2021
 
 Validatie cloud entree vanuit leverancier. 
-202
- 
+
+![image](https://github.com/HenryN-DEN21DS/DataLog/assets/82203621/c5989000-b2d1-44eb-a324-ebec23ca34e5)
+
+
 Azure ontbreekt, terwijl dir vanuit de propagande pagina van Collibra Azure gebeurd. 
 Prutsers.
